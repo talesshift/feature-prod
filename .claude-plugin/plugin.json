@@ -1,0 +1,8 @@
+{
+  "name": "feature-prod",
+  "version": "1.0.0",
+  "description": "Skill manual (/feature-prod) para features de produção: leitura real do código, perguntas socráticas, OWASP 2025/ASVS 5.0, pontos de contenção, TDD e lint escopado ao diff.",
+  "author": { "name": "talesshift" },
+  "license": "MIT",
+  "repository": "https://github.com/talesshift/feature-prod"
+}

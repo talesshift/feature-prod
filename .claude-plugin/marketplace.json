@@ -1,0 +1,7 @@
+{
+  "name": "talesshift-skills",
+  "owner": { "name": "talesshift" },
+  "plugins": [
+    { "name": "feature-prod", "source": "./", "description": "Workflow /feature-prod para features de produção." }
+  ]
+}
